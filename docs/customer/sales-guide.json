@@ -1,0 +1,69 @@
+{
+  "salesGuide": {
+    "timing": {
+      "timingStage": "需求深挖期",
+      "entryStrategy": "以钉钉专业版为切入点，展示AI能力在出版场景的深度应用，帮助客户把现有投入转化为实际业务价值",
+      "urgency": "中"
+    },
+    "stageAdvice": {
+      "focus": "摸清钉钉专业版当前使用深度，识别未被充分利用的功能点，结合AI落地服务包设计增量场景",
+      "approach": "先做一次钉钉使用健康度调研，用数据说话，再顺势推AI落地服务包的增量价值",
+      "risks": "避免直接否定钉钉专业版已有价值，而是强调'深化+AI'而非'替换'"
+    },
+    "competitors": [
+      {
+        "name": "人工处理（现状）",
+        "threat": "中",
+        "strengths": ["编辑习惯延续，操作零成本", "部分流程已固化，不依赖系统"],
+        "weaknesses": ["效率瓶颈，年出书2500余种人工编审压力巨大", "版本管理混乱，多部门协同不透明", "数据分散难汇总，无法支撑决策"],
+        "counterStrategy": "用钉钉AI+服务包补齐效率和质量短板，不增加学习成本"
+      },
+      {
+        "name": "其他AI平台（待比较）",
+        "threat": "低",
+        "strengths": ["可能有更通用的AI能力", "独立于钉钉生态"],
+        "weaknesses": ["需额外采购，与现有钉钉割裂", "迁移成本高，员工需重新学习", "国企采购流程复杂，新供应商引入周期长"],
+        "counterStrategy": "强调与现有钉钉无缝集成，AI服务包是钉钉能力的延伸，无需切换"
+      }
+    ],
+    "decisionChain": {
+      "decisionMakers": [
+        { "name": "尹志勇", "department": "董事长", "reason": "新任董事长，数字化是战略方向，最终拍板AI服务包采购" },
+        { "name": "陈栋", "department": "经理", "reason": "日常运营管理，负责具体业务需求对接和执行推进" }
+      ],
+      "influencers": [
+        { "name": "何少华", "department": "董事", "reason": "董事会成员，对预算和战略有影响力" },
+        { "name": "姚磊", "department": "董事", "reason": "董事会成员，关注投入产出" },
+        { "name": "信息化负责人", "department": "信息化/技术部门", "reason": "技术评估和系统集成对接（需进一步确认具体人选）" }
+      ],
+      "blockers": [
+        { "name": "长江出版传媒集团", "department": "母公司集采", "reason": "大型采购需走集团集采流程，可能拉长决策周期" }
+      ]
+    },
+    "avoidTopics": [
+      "钉钉专业版买错了/买了没价值——应强调深化应用而非否定已有投入",
+      "与前任董事长何龙的数字化路线对比——新领导上任，需对齐新战略",
+      "提及公司51件诉讼案件——与业务无关，避免分散注意力"
+    ],
+    "interviewGuide": {
+      "fromRequirements": []
+    },
+    "tracking": {
+      "coverageRate": 0,
+      "coveredCount": 0,
+      "totalCount": 0,
+      "pendingCritical": []
+    },
+    "nextActions": [
+      { "action": "安排一次钉钉使用健康度调研，了解专业版各模块使用情况", "deadline": "2026-05-13", "owner": "销售" },
+      { "action": "收集出版行业AI应用场景案例，准备定制化演示", "deadline": "2026-05-16", "owner": "售前" },
+      { "action": "确认信息化负责人人选，建立技术对接通道", "deadline": "2026-05-20", "owner": "销售" },
+      { "action": "设计AI落地服务包demo，结合编审管理、数智化阅读等核心场景", "deadline": "2026-05-23", "owner": "方案" }
+    ],
+    "metadata": {
+      "generatedAt": "2026-05-06T10:00:00Z",
+      "updatedAt": "2026-05-06T10:00:00Z",
+      "version": "1.0"
+    }
+  }
+}
