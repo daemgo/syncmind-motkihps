@@ -1,0 +1,118 @@
+{
+  "companyName": "长江少年儿童出版社（集团）有限公司",
+  "shortName": "长少集团",
+  "summary": "我国成立最早、市场规模最大的专业少儿出版传媒集团，年出书2500余种，全国少儿图书市场排名前三，控股爱立方幼教、海豚传媒等多家子公司。",
+  "industry": "出版传媒",
+  "subIndustry": "少儿图书出版",
+  "scale": "中型企业（员工148人，年营收近6亿元）",
+  "mainBusiness": "少儿图书出版、学前教育服务、儿童动漫影视、国际版权贸易、创客教育",
+  "products": [
+    { "name": "百年百部中国儿童文学经典书系", "description": "精选20世纪初至今120余位作家优秀作品的经典书系，被誉为'中国儿童文学的世纪长城'" },
+    { "name": "主题出版系列", "description": "包括《长征！长征！》《中国共产党人精神谱系故事绘本》《中国力量·讲给孩子的科技传奇》等正能量主题出版物" },
+    { "name": "爱立方儿童教育", "description": "控股子公司，全国国有文化企业第一家幼教类新三板公司" },
+    { "name": "海豚传媒儿童文化服务", "description": "国内知名的混合所有制儿童文化服务品牌" }
+  ],
+  "targetCustomers": ["3-12岁儿童及其家庭", "幼儿园及学前教育机构", "中小学校及图书馆", "儿童阅读推广机构"],
+  "businessModel": "内容出版为核心，线上线下结合，延伸教育服务与版权贸易",
+  "rating": "A",
+  "tags": ["国有企业", "少儿出版龙头", "全媒体出版", "教育服务", "数智化转型", "主题出版", "内容IP运营", "集团化运作"],
+  "website": "http://www.cjcpg.com",
+  "slogan": "文化阵地为根本 / 以内容建设为核心 / 以价值延伸为引擎 / 以创新驱动为支撑",
+  "isListed": false,
+  "stockCode": null,
+  "revenueScale": "5-10亿元区间（2023年近6亿元）",
+  "registration": {
+    "registeredName": "长江少年儿童出版社（集团）有限公司",
+    "registeredCapital": "17499万元",
+    "paidCapital": "17499万元",
+    "establishedDate": "1993-06-10",
+    "legalRepresentative": "尹志勇",
+    "businessStatus": "开业",
+    "shareholders": ["长江出版传媒股份有限公司（100%控股）"],
+    "branchCount": 0,
+    "interpretation": "注册资本1.75亿元全额实缴，资金实力雄厚；为上市公司长江传媒全资子公司，具备强大资本背景；2026年3月完成法人代表变更，组织架构调整中。",
+    "organizationType": "国有企业集团子公司（上市公司旗下专业化集团）",
+    "keyFindings": [
+      "注册资本全额实缴，资金实力雄厚，具备持续扩张能力",
+      "长江出版传媒全资控股，组织层级清晰，决策需遵循集团战略",
+      "无分支机构但对外投资5家公司（部分已注销），采取控股/参股模式扩张"
+    ]
+  },
+  "organization": {
+    "type": "事业部制国有企业集团",
+    "decisionChain": "业务部门提案→子公司/事业部负责人→分管副总→总经理/董事长→集团（长江传媒）审批，大型采购需集团集采",
+    "keyPersons": [
+      { "name": "尹志勇", "title": "董事长（2026年3月新任）" },
+      { "name": "何少华", "title": "董事" },
+      { "name": "陈栋", "title": "经理" },
+      { "name": "姚磊", "title": "董事" }
+    ],
+    "salesStrategy": "主攻B端渠道（学校、图书馆、教育机构）+G端（政府采购、主题出版）+C端（家庭用户）三端联动；强调'中国好书'等权威背书带动市场；建议以数智化阅读服务项目（如用户量20.5万的数智化阅读平台）为核心切入点，强调与现有数字化战略契合度。"
+  },
+  "timing": {
+    "phase": "数字化加速期",
+    "analysisBasis": [
+      "董事长何龙主导'数智化阅读服务项目'，用户量达20.5万，显示数字化转型已在推进",
+      "探索物联网、3D打印等新技术应用于创客教育，技术接受度高",
+      "2026年1-2月已有《夜叉守护神》入选'中国好书'，2025年多本图书获'中国好书'，内容创新活跃"
+    ],
+    "entryStrategy": "建议以'内容管理数字化'（编审系统、版本管理）和'数智化阅读服务'（知识付费、用户画像）为切入点，提供与现有爱立方、海豚传媒等子公司协同的整体解决方案",
+    "urgency": "中等优先级——企业内部有数字化意愿但尚未大规模落地，需抓住管理层调整后的新战略窗口期（建议6个月内）"
+  },
+  "hiring": {
+    "keySignals": [
+      "招聘岗位：新媒体运营设计岗（6000-8000元）、文教营销岗（8000-13000元）",
+      "技术方向：数字化转型需求明显，已探索物联网、3D打印在创客教育领域应用",
+      "管理层变动：2026年3月董事长由何龙变更为尹志勇，正处于领导层调整期"
+    ]
+  },
+  "competition": {
+    "industryRank": "全国少儿图书市场前三",
+    "marketShare": "头部企业（约10-15%市场份额估算）",
+    "mainCompetitors": [
+      "二十一世纪出版社集团",
+      "浙江少年儿童出版社",
+      "接力出版社",
+      "明天出版社"
+    ],
+    "knownClients": ["湖北省图书馆", "中小学校", "各类阅读推广机构"]
+  },
+  "riskAndPolicy": {
+    "legal": {
+      "lawsuitCount": 51,
+      "executedPerson": false,
+      "dishonestPerson": false,
+      "businessAnomalies": [],
+      "equityFreeze": false
+    },
+    "policy": {
+      "isSpecializedSME": false,
+      "smeLevel": "",
+      "isHighTech": false,
+      "digitalTransformation": false,
+      "esgGreen": false
+    }
+  },
+  "painPoints": [
+    { "area": "内容管理", "description": "年出书2500余种，稿件版本管理复杂，多部门协同编审流程不透明", "severity": "高" },
+    { "area": "发行管理", "description": "多渠道（线下发行、数字内容、子公司业务）数据分散，库存与渠道协同效率低", "severity": "中" },
+    { "area": "知识管理", "description": "优质作者资源、编辑经验分散，子公司协同内容资源难以复用", "severity": "中" },
+    { "area": "数字化转型", "description": "数智化阅读服务已有20.5万用户，但整体数字化能力仍处于建设期，需系统化升级", "severity": "高" },
+    { "area": "客户管理", "description": "B端（G端学校图书馆+C端家庭用户）客户信息分散，销售过程不透明", "severity": "中" }
+  ],
+  "opportunities": [
+    { "area": "数字内容平台", "description": "基于数智化阅读服务项目扩展，打造面向家庭的儿童阅读知识付费平台，契合内容延伸战略", "likelihood": "高" },
+    { "area": "编审系统升级", "description": "建设全集团统一的编审工作流系统，提升2500+种书的编校效率和质量管控", "likelihood": "高" },
+    { "area": "数据分析与用户画像", "description": "利用已有20.5万用户数据，构建读者画像体系，支撑精准营销和选题决策", "likelihood": "中" }
+  ],
+  "analysisPath": "A",
+  "confidence": 0.85,
+  "metadata": {
+    "createdAt": "2026-05-06",
+    "updatedAt": "2026-05-06",
+    "createdBy": "AI",
+    "version": "1.0",
+    "sources": ["WebSearch", "WebFetch"],
+    "confidence": 0.85
+  }
+}
